@@ -1,6 +1,8 @@
 # Printing Megapede
 
 [![All parts](http://shellmo.org/Download/Megapede/PartsListA.png)](http://shellmo.org/Download/Megapede/PartsListA.png)  
+Please download each .stl files from [here](https://github.com/shodelta/Megapede/tree/master/Body/stl)
+
 
 ## Parts  
 [MP_MainChassis_A](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_A_x1.stl) * 1 pcs  
@@ -27,17 +29,29 @@
 [MP_Leg_v2_Right](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_Leg_v2_Right_x8.stl) * 8 pcs  
 [![](http://shellmo.org/Download/Megapede/PartsSmall/MP_Leg_Right.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_Leg_Right.png)  
 
+[MP_GearA](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearA_x16.stl) * 16 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearA.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearA.png)  
 
+[MP_GearB](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearB_x12.stl) * 12 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearB.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearB.png)  
 
+[MP_GearC](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearC_x2.stl) * 2 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearC.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearC.png)  
+
+[MP_GearFrange](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearAFrange_x28.stl) * 28 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearFrange.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearFrange.png)  
+
+[MP_GearA](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearA_x16.stl) * 16 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearA.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearA.png)  
 
 
 ## 3DPrint settings  
 Here is an example of our 3Dprint settings  
-Printer: RepRap mendel MAX1.5  
+Printer: RepRap mendel MAX1.5    
 Layer height: 0.2mm or 0.3mm  
 Print speed: 40mm/s  
 Printing temperature: 210 C  
 Shell thickness: 0.4mm  
 Fill density: 50%  
-Total printing time: About 20 hours  
+Total printing time: About 25 hours  
 
