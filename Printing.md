@@ -106,12 +106,12 @@ Printing quality: **Middle**
 
 * [MP_BaseBoard](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_BaseBoard_x2.stl) * 2 pcs  
 Printing quality: **Low**  
-Additional parts for installing circuits.
+Additional parts for installing circuits.  
 [![](http://shellmo.org/Download/Megapede/PartsSmall/MP_BaseBoard.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_BaseBoard.png)  
 
 * [MP_Clip](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_Clip_x8.stl) * 8 pcs  
 Printing quality: **Low**  
-Additional parts for installing circuits.
+Additional parts for installing circuits.  
 [![](http://shellmo.org/Download/Megapede/PartsSmall/MP_Clip.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_Clip.png)  
 
 * [MP_Heart](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_Heart_x1.stl) * 1 pcs  
