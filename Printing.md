@@ -1,6 +1,6 @@
 # Printing Megapede
-* [3dprint settings](https://github.com/shodelta/Megapede/wiki/Printing#3dprint-settings)
-* [Parts](https://github.com/shodelta/Megapede/wiki/Printing#Parts)
+* [3Dprint settings](https://github.com/shodelta/Megapede/wiki/Printing#3dprint-settings)
+* [Parts](https://github.com/shodelta/Megapede/wiki/Printing#parts)
 
 
 
