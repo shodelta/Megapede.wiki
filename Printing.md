@@ -41,9 +41,26 @@ Please download each .stl files from [here](https://github.com/shodelta/Megapede
 [MP_GearFrange](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearAFrange_x28.stl) * 28 pcs  
 [![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearFrange.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearFrange.png)  
 
-[MP_GearA](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearA_x16.stl) * 16 pcs  
-[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearA.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearA.png)  
+[MP_Jointer_v2](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_Jointer_v2_x16.stl) * 16 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_Jointer.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_Jointer.png)  
 
+[MP_CenterBone](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_CenterBone_x8.stl) * 8 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_CenterBone.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_CenterBone.png)  
+
+[MP_SideBone_Left](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_SideBone_Left_x8.stl) * 8 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_SideBone_Left.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_SideBone_Left.png)  
+
+[MP_SideBone_Right](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_SideBone_Right_x8.stl) * 8 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_SideBone_Right.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_SideBone_Right.png)  
+
+[MP_Cring](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_Cring_x76.stl) * 76 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_Cring.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_Cring.png)  
+
+[MP_BaseBoard](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_BaseBoard_x2.stl) * 2 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_BaseBoard.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_BaseBoard.png)  
+
+[MP_Heart](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_Heart_x1.stl) * 1 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_Heart.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_Heart.png)  
 
 ## 3DPrint settings  
 Here is an example of our 3Dprint settings  
