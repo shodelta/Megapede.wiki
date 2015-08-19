@@ -21,7 +21,7 @@ High speed.
 We set Layer height as "0.3mm" and print speed as "40mm/s".  
 
 * **Middle**    
-Some parts require to print with 0.2mm height.  
+Some parts require to be printed with 0.2mm height.  
 We set Layer height as "0.2mm" and print speed as "40mm/s".  
 
 * **High**  
@@ -34,7 +34,6 @@ If you have time to print, we recommended you to print all parts as "0.2mm" Heig
 Please download each .stl files from [here](https://github.com/shodelta/Megapede/tree/master/Body/stl)  
 
 [![All parts](http://shellmo.org/Download/Megapede/PartsListA.png)](http://shellmo.org/Download/Megapede/PartsListA.png)  
-
 
 
 * [MP_MainChassis_A](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_A_x1.stl) * 1 pcs  
