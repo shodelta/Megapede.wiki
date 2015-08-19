@@ -1,16 +1,34 @@
 # Printing Megapede
 
 ## 3DPrint settings  
-Here is an example of our 3Dprint settings  
+**Here is an example of our 3Dprint settings**  
 We designed all parts without need any support material. (Please don't use support)  
-Printer: RepRap mendel MAX1.5  
-Support material: "None"
-Layer height: 0.2mm or 0.3mm (recommended to print with 0.2mm)  
-Print speed: 40mm/s  
-Printing temperature: 210 C  
-Shell thickness: 0.4mm  
-Fill density: 50%  
-Total printing time: About 25 hours  
+Printer: **RepRap mendel MAX1.5**  
+Support material: **"None"**
+Layer height:** 0.2mm or 0.3mm**
+Print speed: **40mm/s**  
+Printing temperature: **210 C**  
+Shell thickness: **0.4mm**  
+Fill density: **50%**  
+Total printing time: **About 25 hours**  
+
+But we set the parameterss for each parts as needed.  
+For example, the "gears" need to be printed with high quality settings.  
+Here we classified the 3D printing quality as 3 types.
+
+**Low**  
+High speed.  
+We set Layer height as "0.3mm" and print speed as "40mm/s".  
+
+**Middle**    
+Some parts require to print with 0.2mm height.  
+We set Layer height as "0.2mm" and print speed as "40mm/s".  
+
+**High**  
+Especially for printing "gears".  
+We set Layer height as "0.2mm" and print speed as "5 mm/s".  
+
+If you have time to print, we recommended you to print all parts as "0.2mm" Height or smaller.
 
 ## Parts  
 Please download each .stl files from [here](https://github.com/shodelta/Megapede/tree/master/Body/stl)  
