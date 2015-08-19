@@ -11,7 +11,7 @@ Please download each .stl files from [here](https://github.com/shodelta/Megapede
 [MP_MainChassis_B](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_B_x2.stl) * 2 pcs  
 [![](http://shellmo.org/Download/Megapede/PartsSmall/MP_MainChassis_B.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_MainChassis_B.png)  
 
-[MP_SideChassis_A](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_A_x2.stl) * 2 pcs  
+[MP_SideChassis_A](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_SideChassis_A_x2.stl) * 2 pcs  
 [![](http://shellmo.org/Download/Megapede/PartsSmall/MP_SideChassis_A.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_SideChassis_A.png)  
 
 [MP_SideChassis_B](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_B_x4.stl) * 4 pcs  
@@ -38,7 +38,7 @@ Please download each .stl files from [here](https://github.com/shodelta/Megapede
 [MP_GearC](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearC_x2.stl) * 2 pcs  
 [![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearC.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearC.png)  
 
-[MP_GearFrange](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearAFrange_x28.stl) * 28 pcs  
+[MP_GearFrange](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_GearFrange_x28.stl) * 28 pcs  
 [![](http://shellmo.org/Download/Megapede/PartsSmall/MP_GearFrange.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_GearFrange.png)  
 
 [MP_Jointer_v2](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_Jointer_v2_x16.stl) * 16 pcs  
