@@ -1,4 +1,8 @@
 # Printing Megapede
+* [3dprint settings](https://github.com/shodelta/Megapede/wiki/Printing#3dprint-settings)
+* [Parts](https://github.com/shodelta/Megapede/wiki/Printing#Parts)
+
+
 
 ## 3DPrint settings  
 **Here is an example of our 3Dprint settings**  
@@ -33,7 +37,7 @@ If you have time to print, we recommended you to print all parts as "0.2mm" Heig
 ## Parts  
 Please download each .stl files from [here](https://github.com/shodelta/Megapede/tree/master/Body/stl)  
 
-[![All parts](http://shellmo.org/Download/Megapede/PartsListA.png)](http://shellmo.org/Download/Megapede/PartsListA.png)  
+[![All parts](http://shellmo.org/Download/Megapede/PartsListA1.png)](http://shellmo.org/Download/Megapede/PartsListA1.png)  
 
 
 * [MP_MainChassis_A](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_A_x1.stl) * 1 pcs  
