@@ -65,7 +65,7 @@ Please download each .stl files from [here](https://github.com/shodelta/Megapede
 ## 3DPrint settings  
 Here is an example of our 3Dprint settings  
 Printer: RepRap mendel MAX1.5    
-Layer height: 0.2mm or 0.3mm  
+Layer height: 0.2mm or 0.3mm (recommended to print with 0.2mm)  
 Print speed: 40mm/s  
 Printing temperature: 210 C  
 Shell thickness: 0.4mm  
