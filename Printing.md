@@ -4,9 +4,17 @@
 
 ## Parts
 [MP_MainChassis_A](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_A_x1.stl) * 1 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_MainChassis_A.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_MainChassis_A.png)  
+
 [MP_MainChassis_B](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_B_x2.stl) * 2 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_MainChassis_B.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_MainChassis_B.png)  
+
 [MP_SideChassis_A](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_A_x2.stl) * 2 pcs  
-[MP_SideChassis_B](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_A_x4.stl) * 4 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_SideChassis_A.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_SideChassis_A.png)  
+
+[MP_SideChassis_B](https://github.com/shodelta/Megapede/blob/master/Body/stl/MP_MainChassis_B_x4.stl) * 4 pcs  
+[![](http://shellmo.org/Download/Megapede/PartsSmall/MP_SideChassis_B.png)](http://shellmo.org/Download/Megapede/PartsFull/MP_SideChassis_B.png)  
+
 
 
 ## 3DPrint settings  
