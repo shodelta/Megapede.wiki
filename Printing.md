@@ -5,7 +5,7 @@
 
 
 ## 3DPrint settings  
-**Here is an example of our 3Dprint settings**  
+###Example of our 3Dprint settings
 We designed all parts without need any support material. (Please don't use support)  
 * **Printer:** RepRap mendel MAX1.5  
 * **Support material:** "None"
@@ -16,6 +16,7 @@ We designed all parts without need any support material. (Please don't use suppo
 * **Fill density:** 50%  
 * **Total printing time:** About 25 hours  
 
+###Printing qualities
 But we set the parameterss for each parts as needed.  
 For example, the "gears" need to be printed with high quality settings.  
 Here we classified the 3D printing quality as 3 types.
